@@ -1,0 +1,80 @@
+
+media:
+  - name: images
+    label: Fotografías de AYA
+    input: uploads/images
+    output: /aya-web/uploads/images
+    categories: [image]
+    rename: safe
+
+  - name: videos
+    label: Videos de AYA
+    input: uploads/videos
+    output: /aya-web/uploads/videos
+    categories: [video]
+    rename: safe
+
+content:
+  - name: site
+    label: Contenido de AYA
+    type: file
+    path: data/site.json
+    fields:
+      - name: hero_eyebrow
+        label: Frase de portada
+        type: string
+      - name: hero_title
+        label: Título principal
+        type: string
+      - name: hero_intro
+        label: Texto de portada
+        type: text
+      - name: hero_video
+        label: Video principal
+        type: file
+        options:
+          media: videos
+      - name: essence_image
+        label: Fotografía de nuestra esencia
+        type: image
+        options:
+          media: images
+      - name: product_name
+        label: Nombre del producto
+        type: string
+      - name: product_description
+        label: Descripción de CALMA
+        type: text
+      - name: product_price
+        label: Precio de CALMA
+        type: string
+      - name: product_image
+        label: Fotografía de CALMA
+        type: image
+        options:
+          media: images
+      - name: ritual_1_image
+        label: Ritual 1 - Preparar el espacio
+        type: image
+        options:
+          media: images
+      - name: ritual_2_image
+        label: Ritual 2 - Encender la vela
+        type: image
+        options:
+          media: images
+      - name: ritual_3_video
+        label: Ritual 3 - Respirar y escuchar
+        type: file
+        options:
+          media: videos
+      - name: ritual_4_image
+        label: Ritual 4 - Recordar la tierra
+        type: image
+        options:
+          media: images
+      - name: ritual_5_image
+        label: Ritual 5 - Agradecer y continuar
+        type: image
+        options:
+          media: images
